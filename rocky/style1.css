@@ -1,0 +1,85 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* Background */
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+}
+
+/* Container */
+
+.container{
+text-align:center;
+background:rgba(0,0,0,0.6);
+padding:50px;
+border-radius:12px;
+box-shadow:0 0 25px rgba(0,0,0,0.8);
+width:400px;
+}
+
+/* Title */
+
+h1{
+font-size:28px;
+margin-bottom:30px;
+color:#00ffff;
+}
+
+/* Buttons */
+
+a{
+display:block;
+margin:12px 0;
+padding:12px;
+text-decoration:none;
+color:white;
+border-radius:8px;
+font-weight:500;
+transition:0.3s;
+}
+
+/* Button Colors */
+
+.dashboard{
+background:#3498db;
+}
+
+.tournament{
+background:#9b59b6;
+}
+
+.profile{
+background:#2ecc71;
+}
+
+.logout{
+background:#e74c3c;
+}
+
+.login{
+background:#1abc9c;
+}
+
+.register{
+background:#f39c12;
+}
+
+/* Hover Effect */
+
+a:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px rgba(0,255,255,0.5);
+}
